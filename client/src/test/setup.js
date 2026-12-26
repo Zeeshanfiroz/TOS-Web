@@ -1,3 +1,4 @@
+import { beforeEach } from 'vitest'
 import '@testing-library/jest-dom/vitest';
 
 // jsdom lacks matchMedia, which some libs / components reference
